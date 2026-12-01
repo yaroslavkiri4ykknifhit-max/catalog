@@ -358,6 +358,51 @@
         "Red lemonade",
         "Melon blueberry"
       ]
+    },
+    {
+      "id": "1796103499363",
+      "name": "ICEBERG LIMITED EDITION 130мг",
+      "price": 17,
+      "categoryId": "snus",
+      "image": "images/img_1796103748568_mhowq7f.jpeg",
+      "options": [
+        "Strawberry Mango Gum",
+        "Watermelon Mint Gum"
+      ]
+    },
+    {
+      "id": "1796103499812",
+      "name": "ELFBAR BC45000",
+      "price": 55,
+      "categoryId": "disposables",
+      "image": "images/img_1796103750845_jz2704e.jpeg",
+      "options": [
+        "Blue Razz Ice",
+        "Pomegranate Raspberry Lime",
+        "Watermelon Ice"
+      ]
+    },
+    {
+      "id": "1796103500299",
+      "name": "УБИВАШКА",
+      "price": 16,
+      "categoryId": "liquids",
+      "image": "images/img_1796103752644_y1rq7gk.jpeg",
+      "options": [
+        "Малиново-арбузное варенье",
+        "Смородиновая конфета"
+      ]
+    },
+    {
+      "id": "1796103681533",
+      "name": "ISTERIKA САМОУБИЙЦА V2",
+      "price": 16,
+      "categoryId": "liquids",
+      "image": "images/img_1796103754314_uxto3jk.jpeg",
+      "options": [
+        "Киви энергетик",
+        "Ментос смородина малина"
+      ]
     }
   ]
 }
