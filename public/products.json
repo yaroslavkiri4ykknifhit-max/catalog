@@ -50,16 +50,6 @@
       ]
     },
     {
-      "id": "l3",
-      "categoryId": "liquids",
-      "name": "Жидкость Самоубийца V2",
-      "price": 16,
-      "image": "images/img_1790344900098_rd71vc0.jpeg",
-      "options": [
-        "Нет в наличии"
-      ]
-    },
-    {
       "id": "l4",
       "categoryId": "liquids",
       "name": "Жидкость Монашка",
@@ -183,7 +173,8 @@
       "categoryId": "disposables",
       "image": "images/img_1790351331542_o8f30u9.jpeg",
       "options": [
-        "Нет в наличии"
+        "Grapefruit Passion Guava",
+        "Sour Strawberry Dragonfruit"
       ]
     },
     {
@@ -199,12 +190,12 @@
     },
     {
       "id": "1790352266550",
-      "name": "XROS 6 MINI",
-      "price": 75,
+      "name": "XROS 6 MINI Leather Edition",
+      "price": 90,
       "categoryId": "pod-systems",
-      "image": "images/img_1790352300711_6gj42cw.jpeg",
+      "image": "images/img_1796103384782_bnjbg4o.jpeg",
       "options": [
-        "Brown"
+        "Blue Denim"
       ]
     },
     {
@@ -214,13 +205,14 @@
       "categoryId": "liquids",
       "image": "images/img_1790352648875_vxnyjrq.jpeg",
       "options": [
-        "Анимовое семя черной смородины",
-        "арбуз",
-        "вишня",
-        "голубой лимонад",
-        "еживичный лимон",
-        "манго персик",
-        "пина колада"
+        "Kiwi Passion Fruit Guava",
+        "Strawberry Raspberry Cherry Ice",
+        "Pina Colada",
+        "Pink Grapefruit",
+        "Pink Lemonade Soda",
+        "Blueberry Rose Mint",
+        "Blueberry Cherry Cranberry",
+        "Blueberry Raspberry Pomegranate"
       ]
     },
     {
@@ -233,7 +225,10 @@
         "лимонный мармелад",
         "клюква в содовой",
         "груша с кокосом",
-        "лимонад из детства"
+        "лимонад из детства",
+        "клубничный мохито",
+        "малина гранат",
+        "малина личи"
       ]
     },
     {
@@ -270,7 +265,7 @@
       "categoryId": "disposables",
       "image": "images/img_1792913413306_x6067ra.jpeg",
       "options": [
-        "Северные ягоды"
+        "Нет в наличии"
       ]
     },
     {
@@ -306,10 +301,8 @@
       "categoryId": "snus",
       "image": "images/img_1792913418594_8b06f15.jpeg",
       "options": [
-        "blueberry",
-        "Lime soda",
-        "Mango",
-        "Pineapple"
+        "Blueberry",
+        "Mango"
       ]
     },
     {
@@ -319,10 +312,7 @@
       "categoryId": "liquids",
       "image": "images/img_1792913420319_yafbt5i.jpeg",
       "options": [
-        "Orange soda",
-        "Strawberry raspberry cherry ice",
-        "Grapey",
-        "Grape mint"
+        "Нет в наличии"
       ]
     },
     {
@@ -332,8 +322,7 @@
       "categoryId": "snus",
       "image": "images/img_1792913421805_hoqxp1d.jpeg",
       "options": [
-        "Оригинал",
-        "Классика"
+        "Нет в наличии"
       ]
     },
     {
@@ -348,13 +337,13 @@
     },
     {
       "id": "1792941856147",
-      "name": "ICEBERG STRONG/ULTRA",
+      "name": "ICEBURG STRONG/ULTRA",
       "price": 16,
       "categoryId": "snus",
       "image": "images/img_1792941975005_9ltlaml.jpeg",
       "options": [
-        "Black strong",
-        "Cherry ice strong"
+        "Grape Shot Ultra",
+        "Purple Ultra"
       ]
     },
     {
